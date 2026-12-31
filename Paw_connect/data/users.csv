@@ -1,0 +1,4 @@
+"id","name","email","password","phone","address","role","active","joinedDate"
+"USR-001","Hannah Patel","hannah.patel@mail.uk","user123","+44 7700 900124","14 Maple Crescent, Cambridge","USER","true","2026-09-02"
+"USR-002","Liam Brooks","liam.brooks@mail.uk","user123","+44 7700 900458","29 River Lane, Oxford","USER","true","2026-10-11"
+"ADM-001","Dr. Elena Vance","elena.vance@pawconnect.org","admin123","+44 20 7946 0321","PawConnect Main Shelter, London","ADMIN","true","2026-01-15"

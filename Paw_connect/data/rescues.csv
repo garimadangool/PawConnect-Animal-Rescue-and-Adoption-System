@@ -1,0 +1,4 @@
+"id","userId","animalType","description","location","reportedDate","contactInfo","assignedTo","status","updatedDate"
+"RES-042","USR-001","Dog","Injured stray dog limping gently near the south pond bench.","Oakwood Park, South Entrance","2026-12-23","+44 7700 900124","Officer M. Reed","Rescue in Progress","2026-12-24"
+"RES-041","USR-002","Cat","Small shivering kitten sheltered inside box behind bakery alleyway.","18 Station Road, Alleyway B","2026-12-10","+44 7700 900458","Dr. S. Khan","Rescued","2026-12-11"
+"RES-040","USR-001","Rabbit","Domestic rabbit spotted wandering along quiet cycle path.","Mill Creek Path","2026-11-16","+44 7700 900124","Volunteer Team A","Closed","2026-11-17"
